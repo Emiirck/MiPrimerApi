@@ -1,0 +1,9 @@
+@MiPrimerApi_HostAddress = http://localhost:5231
+
+GET {{MiPrimerApi_HostAddress}}/
+Accept: application/json
+###
+
+GET {{MiPrimerApi_HostAddress}}/Tareas
+Accept: application/json
+###
